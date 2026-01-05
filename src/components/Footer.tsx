@@ -60,7 +60,7 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
-                <span className="font-body text-muted-foreground">123 Industrial Way, Tool City, TC 12345</span>
+                <span className="font-body text-muted-foreground">7, Amaravathi Towers, Vasavi Street, NH-7, Bangalore Bye pass Road, near K.V.B Bank, Hosur, Tamil Nadu 635109</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0" />
